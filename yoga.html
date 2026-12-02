@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Yoga Day - College Event</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4fff8;
+            color: #234;
+        }
+
+        header {
+            background: #075b45;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            font-size: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        .hero {
+            min-height: 480px;
+            background: linear-gradient(90deg,
+                rgba(0, 60, 40, .85),
+                rgba(0, 60, 40, .25)),
+                url("https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1600")
+                center/cover;
+            display: flex;
+            align-items: center;
+            padding: 50px 8%;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #f6c453;
+            color: #173d30;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #075b45;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 22px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #0002;
+        }
+
+        .card h3 {
+            color: #087454;
+            margin-bottom: 12px;
+        }
+
+        .schedule {
+            background: #e5f5eb;
+        }
+
+        table {
+            width: 100%;
+            max-width: 750px;
+            margin: auto;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            padding: 15px;
+            border: 1px solid #b9d9c5;
+        }
+
+        th {
+            background: #075b45;
+            color: white;
+        }
+
+        .register {
+            background: #075b45;
+            color: white;
+        }
+
+        .register h2 {
+            color: white;
+        }
+
+        form {
+            max-width: 450px;
+            margin: auto;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 6px;
+        }
+
+        button {
+            background: #f6c453;
+            color: #173d30;
+            border: none;
+            padding: 13px 30px;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #063d30;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>🌿 Yoga Day 2026</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#activities">Activities</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#register">Register</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <div>
+            <h1>International Yoga Day</h1>
+            <p>Yoga for Health, Peace and Happiness</p>
+            <p>Join us and experience the power of yoga!</p>
+            <a href="#register" class="btn">Register Now</a>
+        </div>
+    </div>
+
+    <section class="about" id="about">
+        <h2>About The Event</h2>
+        <p>
+            Our college is organizing a special Yoga Day event
+            to promote physical fitness, mental peace and a healthy
+            lifestyle. Students and faculty members are invited
+            to participate in this wonderful celebration.
+        </p>
+    </section>
+
+    <section id="activities">
+        <h2>Event Activities</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🧘 Yoga Practice</h3>
+                <p>Learn and practice different yoga asanas.</p>
+            </div>
+
+            <div class="card">
+                <h3>🌞 Meditation</h3>
+                <p>Improve concentration and inner peace.</p>
+            </div>
+
+            <div class="card">
+                <h3>💚 Health Awareness</h3>
+                <p>Understand the benefits of a healthy lifestyle.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="schedule" id="schedule">
+        <h2>Event Schedule</h2>
+
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Activity</th>
+            </tr>
+            <tr>
+                <td>9:00 AM</td>
+                <td>Welcome Ceremony</td>
+            </tr>
+            <tr>
+                <td>9:30 AM</td>
+                <td>Yoga Practice</td>
+            </tr>
+            <tr>
+                <td>10:30 AM</td>
+                <td>Meditation Session</td>
+            </tr>
+            <tr>
+                <td>11:00 AM</td>
+                <td>Health Awareness Speech</td>
+            </tr>
+            <tr>
+                <td>12:00 PM</td>
+                <td>Vote of Thanks</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="register" id="register">
+        <h2>Student Registration</h2>
+        <p>Register now to participate in the Yoga Day event.</p>
+
+        <form id="registrationForm">
+            <input type="text" placeholder="Enter Your Name" required>
+            <input type="email" placeholder="Enter Your Email" required>
+            <input type="text" placeholder="Enter Your Department" required>
+
+            <select required>
+                <option value="">Select Your Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 College Yoga Day Event</p>
+        <p>Promoting Health, Peace and Happiness</p>
+    </footer>
+
+    <script>
+        document.getElementById("registrationForm")
+        .addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Registration submitted successfully!");
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
